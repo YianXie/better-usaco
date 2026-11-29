@@ -230,6 +230,19 @@ footer {
     margin: 0;
 }
 
+.footer-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    color: var(--text-primary);
+    text-decoration: none;
+}
+
+.footer-link:hover,
+.footer-link:focus-visible {
+    text-decoration: underline;
+}
+
 /* Scrollbar styling */
 main::-webkit-scrollbar {
     width: 6px;
